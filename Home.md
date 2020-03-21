@@ -1,1 +1,1 @@
-Welcome to the api-test-demo wiki!
+Welcome to the api-test-demo!
